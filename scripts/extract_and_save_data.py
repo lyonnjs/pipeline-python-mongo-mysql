@@ -6,7 +6,7 @@ from pymongo.server_api import ServerApi
 
 def connect_mongo():
     # Replace the uri string with your MongoDB deployment's connection string.
-    uri = "mongodb+srv://layonrojas:54321@cluster-pipeline.mgqouvs.mongodb.net/?retryWrites=true&w=majority&appName=Cluster-pipeline"
+    uri = "MONGODB_URI"
     client = MongoClient(uri, server_api=ServerApi('1'))
     return client
 
@@ -35,8 +35,8 @@ if __name__ == "__main__":
     data = extract_api_data("https://labdados.com/produtos")
     print(f"Total de documentos extraídos da API: {len(data)}")
     
-    # n_docs = insert_data(collection, data)
-    # print(f"Total de documentos inseridos no MongoDB: {n_docs}")
+    n_docs = insert_data(collection, data)
+    print(f"Total de documentos inseridos no MongoDB: {n_docs}")
 
     client.close()
 
