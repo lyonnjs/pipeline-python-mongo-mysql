@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.build/
+build/
+dist/
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb:Zone.Identifier
+
+# Ambiente virtual
+venv/
+.venv/
+.env/
+env/
+ENV/
+
+# Dados sensíveis e temporários
+data/*.csv
+data/*.json
+data/*.xlsx
+data/*.db
+outputs/
+logs/
+tmp/
+.cache/
+*.log
+
+# Arquivos de configuração sensíveis
+.env
+*.env
+.env.local
+.env.production
+.env.staging
+config.ini
+secrets.json
+
+# VS Code
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+!.vscode/extensions.json
+
+# Sistema operacional
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*~
+
+# Arquivos específicos do projeto
+# Descomente se necessário:
+# *.sqlite
+# *.db
+# credentials.json
